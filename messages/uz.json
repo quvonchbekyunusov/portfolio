@@ -1,0 +1,136 @@
+{
+  "Navigation": {
+    "home": "Asosiy",
+    "about": "Men haqimda",
+    "projects": "Loyihalar",
+    "experience": "Tajriba",
+    "skills": "Ko'nikmalar",
+    "contact": "Aloqa"
+  },
+  "Hero": {
+    "title": "Senior Frontend Dasturchi",
+    "greeting": "Salom, men",
+    "name": "Quvonchbek Yunusov",
+    "description": "React, Next.js va React Native yordamida zamonaviy, kengaytiriladigan va yuqori samarali ilovalar yarataman.",
+    "available": "Yangi imkoniyatlar uchun ochiqman",
+    "viewWork": "Loyihalarni ko'rish",
+    "contactMe": "Men bilan bog'lanish",
+    "devPassion": "Kengaytiriladigan tizimlar yaratish"
+  },
+  "About": {
+    "title": "Men haqimda",
+    "p1": "6 yildan ortiq tajribaga ega Senior dasturchi sifatida veb, mobil va desktop platformalarini qamrab oluvchi murakkab va kengaytiriladigan tizimlarni yaratishga ixtisoslashganman.",
+    "p2": "Mening faoliyatim Toshkent Axborot Texnologiyalari Universiteti (TATU) dagi ta'lim bilan boshlangan va shundan beri men frontend va mobil guruhlarni boshqarish, samaradorlikni oshirish hamda intuitiv interfeyslarni yaratish imkoniyatiga ega bo'ldim.",
+    "p3": "Termal printerlarni to'g'ridan-to'g'ri mobil ilovalarga ulash bo'ladimi, zamonaviy Next.js veb-ilovalarini ishlab chiqish yoki yadroviy React arxitekturasini optimallashtirish bo'ladimi — menda toza kod yozish va premium raqamli mahsulotlar yaratish ishtiyoqi baland.",
+    "yearsExp": "6+ yil TAJRIBA",
+    "yearsExpDesc": "Ko'p platformali dasturiy ta'minot yaratish sohasida professional.",
+    "frontendLead": "Frontend Lead",
+    "frontendLeadDesc": "UI ni boshqarish, arxitekturani standartlashtirish va muammolarni hal qilish.",
+    "mobileDev": "Mobil va Desktop",
+    "mobileDevDesc": "React/Next.js va React Native yordamida mobil ilovalar orasidagi uzilishlarni yo'qotish."
+  },
+  "Contact": {
+    "title": "Aloqa",
+    "description": "Ayni paytda men yangi imkoniyatlar uchun ochiqman. Agar savolingiz bo'lsa yoki shunchaki salomlashmoqchi bo'lsangiz, men imkon qadar tezroq javob berishga harakat qilaman!",
+    "sayHello": "Salom yo'llash"
+  },
+  "Metadata": {
+    "title": "Quvonchbek Yunusov | Senior Frontend va Mobil Dasturchi",
+    "description": "Quvonchbek Yunusovning portfolio sayti, React, Next.js va React Native yordamida zamonaviy, kengaytiriladigan va yuqori samarali ilovalar yaratish."
+  },
+  "Projects": {
+    "title": "Tanlangan ishlar",
+    "description": "Men yaratgan korporativ darajadagi dasturlar, avtomatlashtirilgan ekotizimlar va yuqori samarali raqamli mahsulotlar namoyishi.",
+    "noImage": "Rasm yo'q",
+    "ProjectsData": {
+    "indexbozor": {
+      "title": "Indexbozor",
+      "shortDescription": "Katalog, rang va qismlar bo'yicha filterlarni o'z ichiga olgan murakkab qidiruvli zamonaviy savdo platformasi va marketpleys.",
+      "role": "Lead Frontend"
+    },
+    "tezparcel": {
+      "title": "TEZPARCEL Ekotizimi",
+      "shortDescription": "Xalqaro yuk yetkazib berish bo'yicha to'liq logistika tizimi, xodimlar uchun mobil ilova va Brother yorliq printeri integratsiyasini o'z ichiga oladi.",
+      "role": "Mobile & Web Developer"
+    },
+    "uniclass": {
+      "title": "Uniclass Education",
+      "shortDescription": "Yuqori samarali va SEO moslashtirilgan interfeys bilan o'quvchilar, o'qituvchilar va ma'murlarni bog'lovchi ko'p rolli onlayn ta'lim tizimi.",
+      "role": "Frontend Architect"
+    },
+    "apexpizza": {
+      "title": "Apexpizza Avtomatizatsiyasi",
+      "shortDescription": "Web buyurtma, mijozlar uchun cross-platform mobil ilova, yetkazib berish va ichki menejmentni birlashtiruvchi to'liq avtomatlashgan tizim.",
+      "role": "Senior Developer"
+    },
+    "applebro": {
+      "title": "Apple Bro CRM",
+      "shortDescription": "Texnika savdosi, xavfsiz marketing tizimi hamda hisobot ko'rsatkichlarini real vaqt rejimida avtomatlashtiruvchi ichki CRM.",
+      "role": "Lead Developer"
+    },
+    "biznesaziya": {
+      "title": "Biznes Aziya Ilovasi",
+      "shortDescription": "Internet o'chganda ham ishlay oladigan mobil ilova hamda barmoq izi/PIN kod bilan biometrik autentifikatsiyani o'z ichiga oladi.",
+      "role": "Mobile Developer"
+    }
+  }
+  },
+  
+  "Experience": {
+    "title": "Tajriba",
+     "ExperienceData": {
+    "1": {
+      "role": "Lead Developer",
+      "company": "NOVAS",
+      "period": "Oktabr 2021 – Hozirgacha",
+      "description": "Murakkab CRM va marketplace platformalarida yetakchi dasturchi. Ilg'or frontend optimizatsiyasi orqali unumdorlikni 30% ga oshirdi. React, Next.js va React Native yordamida dinamik kengaytiriladigan ekotizimlar qurildi."
+    },
+    "2": {
+      "role": "Frontend Engineer",
+      "company": "SoftCity",
+      "period": "Iyul 2022 – May 2023",
+      "description": "Murakkab boshqaruv panellari va qayta ishlatiladigan komponentlar kutubxonalarini loyihalashtirdi. Ma'lumotlarni interaktiv ko'rsatish orqali foydalanuvchi tajribasini boyitdi."
+    },
+    "3": {
+      "role": "Mobile Developer",
+      "company": "Handy App",
+      "period": "May 2022 – Iyul 2022",
+      "description": "React Native dasturlarida uzluksiz mobil UX va kompleks REST API integratsiyalarini yaratishga qaratilgan faoliyat olib bordi."
+    },
+    "4": {
+      "role": "Frontend Dasturchi",
+      "company": "Lavina Tech & ZetSoft",
+      "period": "2020 – 2022",
+      "description": "Rivojlanayotgan startaplar uchun yadroviy marketplace frontendlarini va kross-platforma mobil ilovalarini ishlab chiqishda ishtirok etdi."
+    }
+  }
+  },
+ 
+  "Skills": {
+    "title": "Ko'nikmalar va Texnologiyalar",
+    "description": "Mening texnik tajribam va kengaytiriladigan mahsulotlarni yaratishda foydalanadigan vositalarim haqida to'liq ma'lumot.",
+     "SkillsData": {
+    "frontend": {
+      "title": "Frontend Ekotizimi",
+      "items": "React.js, Next.js App Router, TypeScript, Tailwind CSS, Framer Motion"
+    },
+    "mobile": {
+      "title": "Mobil va Desktop",
+      "items": "React Native (Android/iOS), Electron, Brother Label Printer SDK"
+    },
+    "state": {
+      "title": "Holat boshqaruvi (State Manager)",
+      "items": "Redux Toolkit (RTK), React Query, Zustand"
+    },
+    "architecture": {
+      "title": "Arxitektura va UX",
+      "items": "Mikro-interaksiyalar, Glassmorphism UI, SEO Optimizatsiya, Mahalliylashtirish (next-intl)"
+    },
+    "integrations": {
+      "title": "Integratsiyalar",
+      "items": "REST API, Firebase, Google Maps API, Biometrik Autentifikatsiya (PIN/Barmoq izi)"
+    }
+  }
+  }
+ 
+}
